@@ -1,6 +1,14 @@
-# 🍷 Spice Wine Admin Dashboard
+# Spicewyn Admin Dashboard
 
 A modern, feature-rich eCommerce admin dashboard built with Next.js 15, featuring a beautiful dark theme, multiple color schemes, and comprehensive product management capabilities.
+
+## 👨‍💻 **Created & Developed by: [Hashil Nisam](https://github.com/hashilnizam)**
+
+**Core Architecture & Logic**: Hashil Nisam  
+**UI/UX Design & Implementation**: Hashil Nisam  
+**Mobile Optimization**: Hashil Nisam
+
+---
 
 ![Next.js](https://img.shields.io/badge/Next.js-15.2.4-black)
 ![React](https://img.shields.io/badge/React-19-blue)
